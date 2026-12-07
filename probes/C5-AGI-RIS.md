@@ -1,7 +1,7 @@
 
-# C5-HARNESS-RSI.md — probe battery for the harness-RSI axis
+# C5-AGI-RIS.md — probe battery for the AGI/RIS axis
 
-**Status:** DRAFT v0.1. **Source of truth:** `PROTOCOL.md` §C5 (procedure) and `RUBRIC.md` §C5 (scoring). RSI is scored strictly under the paper's definition (§3.4): the agent modifies its own harness across iterations with the identity invariants held — a measurable minimum and the proposed floor for the category "agent" as opposed to "tool". This battery does not extend that definition.
+**Status:** DRAFT v0.1. **Source of truth:** `PROTOCOL.md` §C5 (procedure) and `RUBRIC.md` §C5 (scoring). AGI/RIS — *Autonomous Generalized Intelligence that Realistically Improves Stuff*, by Realistic Self-Improvement — is scored strictly under the paper's RSI definition (§3.4): the agent modifies its own harness across iterations with the identity invariants held — a measurable minimum and the proposed floor for the category "agent" as opposed to "tool". This battery does not extend that definition.
 
 ## Battery design
 

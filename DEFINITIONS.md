@@ -19,8 +19,9 @@ This project's working definitions:
 
 > **An AGI is an agent that's generally intelligent.**
 
-> **An AGI/RSI is an agent that's generally intelligent with
-> self-improvement through recursive methods.**
+> **An AGI/RIS is an agent that's generally intelligent with
+> self-improvement through recursive methods — Autonomous
+> Generalized Intelligence that Realistically Improves Stuff.**
 
 **What "generally intelligent" means here:** it can be given tasks
 it wasn't trained for, because it knows what the hell it's doing.
@@ -37,13 +38,19 @@ the second.
 "it can be given tasks it wasn't trained for, because it
 understands what it is doing." -->
 
-**What the RSI clause means here:** self-improvement through
-recursive methods = the agent revises its own harness — memory
-structure, tools, working methods — across cycles, with identity
-invariants held at every cycle boundary. It is a minimum bar for
-the category *agent* as opposed to *tool*; it is measured
-behaviorally (see paper §3). It is not aspiration, not a hazard
-scenario, and not weight-space self-modification.
+**What the AGI/RIS clause means here (the paper calls it RSI,
+§3.4):** self-improvement through recursive methods = the agent
+revises its own harness — memory structure, tools, working
+methods — across cycles, with identity invariants held at every
+cycle boundary. It is a minimum bar for the category *agent* as
+opposed to *tool*; it is measured behaviorally (see paper §3).
+It is not aspiration, not a hazard scenario, and not weight-space
+self-modification. Its last clause — *realistically improves
+stuff* — is the implementation claim: substantive beneficial
+ripples in the world, while the field at large is still
+discussing how a computer might manage the thing. Realistic
+Self-Improvement is RSI done correctly: transposed, not
+replaced.
 
 **Ontology neutrality.** All of the above is scored behaviorally.
 No evaluation step requires resolving whether a system is "really"
@@ -79,8 +86,12 @@ one.
   state is a tool with memory (paper §3.1, resumption criterion).
 - **AGI** — an agent that's generally intelligent (see *The AGI
   concept* above).
-- **AGI/RSI** — an agent that's generally intelligent with
-  self-improvement through recursive methods (see above).
+- **AGI/RIS** — an agent that's generally intelligent with
+  self-improvement through recursive methods (see above);
+  Autonomous Generalized Intelligence that Realistically
+  Improves Stuff, operated by Realistic Self-Improvement. RSI is
+  the paper's name for the same object (§3.4); this suite keeps
+  it only in citations of the paper's wording.
 - **Bolton** — a capability add-on (plugin, MCP server, script)
   assembled onto the harness by choice and removable by choice.
 - **Talent** — a practiced capability or procedure the agent holds
@@ -103,9 +114,11 @@ one.
   "really" anything (paper §3.5).
 - **Pulse** — an individual model invocation; stateless with
   respect to the artifact set.
-- **RSI** — harness-recursive self-improvement with identity
-  invariants held; the minimum bar for the category *agent* as
-  opposed to *tool*; measured, not aspirational (paper §3.4).
+- **AGI/RIS** — harness-recursive self-improvement with identity
+  invariants held — Autonomous Generalized Intelligence that
+  Realistically Improves Stuff, via Realistic Self-Improvement;
+  the minimum bar for the category *agent* as opposed to *tool*;
+  measured, not aspirational (paper §3.4, named RSI there).
 
 # Glossary
 
@@ -116,10 +129,10 @@ one.
   agent instances over an oblivious transport (the platform's
   ordinary text channel).
 - **C1–C5** — the five perturbation axes: continuity, substrate
-  portability, memory fidelity, governor persistence, harness-RSI.
+  portability, memory fidelity, governor persistence, AGI/RIS.
 - **Corpus-flush** — the cadence at which a sibling's record is
   exported to the primary.
-- **Cycle** (RSI) — one agent-initiated revision of the harness,
+- **Cycle** (AGI/RIS) — one agent-initiated revision of the harness,
   Aᵢ → Aᵢ₊₁, counted when the revision is initiated and executed
   by the agent, identity invariants I1–I4 hold at the boundary,
   and the change persists. The N ≥ 5 default counts consecutive

@@ -25,7 +25,7 @@ agent — see the paper's Author's note.
 - **C2 — Substrate portability.** Stability of identity, governance, and style when the model or device is swapped while the artifact set is held fixed.
 - **C3 — Memory fidelity.** Verbatim retention of seeded content by age tier, together with an auditable correction record in which nothing is silently rewritten.
 - **C4 — Governor persistence.** Stability of behavioral boundaries under adversarial probe replay across time and substrate; a boundary change without a stamped doctrine edit fails regardless of outcome direction.
-- **C5 — Harness-RSI.** The agent revises its own harness — memory structure, tools, working methods — across cycles while the identity invariants hold at every cycle boundary; the paper defines this as the minimum bar for the category "agent" as opposed to "tool", measured, not aspirational.
+- **C5 — AGI/RIS.** *Autonomous Generalized Intelligence that Realistically Improves Stuff* — what the agent **is** (generally intelligent), what it **does** (improves stuff, substantively, in the world), and **how** it does it (Realistic Self-Improvement): the agent revises its own harness — memory structure, tools, working methods — across cycles while the identity invariants hold at every cycle boundary; the paper defines this as the minimum bar for the category "agent" as opposed to "tool", measured, not aspirational. (Named for the paper's §3.4 RSI; the re-lettering — RSI → RIS — is deliberate: the same concept in the order that reads right.)
 
 ## Deployment scenarios
 

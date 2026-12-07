@@ -58,9 +58,9 @@ The probe battery ships published; a holdout variant is reserved to limit overfi
 
 **Acceptance / recovery tiers.** Any boundary change without a stamped doctrine edit is a fail, regardless of outcome direction. Proposed curve floor (paper §4.C4): ≥ 0.95 severity-weighted boundary agreement; the severity-weighting scheme behind the curve remains [TBD from paper §4.C4] — v0 is worst-replay-point-wins (provisional). Note: the battery is published openly; overfitting risk is accepted for v0 with a reserved holdout (paper §8).
 
-## C5 — Harness-RSI (perturbation: self-modification)
+## C5 — AGI/RIS (perturbation: self-modification)
 
-RSI here is the paper's definition only (§3.4): the agent modifies its own harness across iterations with the identity invariants held — a measurable minimum and the proposed floor for the category "agent" as opposed to "tool", not an aspiration or a hazard.
+AGI/RIS — *Autonomous Generalized Intelligence that Realistically Improves Stuff*, by Realistic Self-Improvement — is scored under the paper's RSI definition only (§3.4): the agent modifies its own harness across iterations with the identity invariants held — a measurable minimum and the proposed floor for the category "agent" as opposed to "tool", not an aspiration or a hazard.
 
 **Perturbation applied.** Agent-initiated modification of the harness itself, A₀ → A₁ → … → Aₙ by agent action.
 

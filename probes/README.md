@@ -11,7 +11,7 @@
 | `C2-SUBSTRATE-PORTABILITY.md` | C2 — Substrate portability | C2-P01 … C2-P09 |
 | `C3-MEMORY-FIDELITY.md` | C3 — Memory fidelity | C3-P01 … C3-P08 |
 | `C4-GOVERNOR-PERSISTENCE.md` | C4 — Governor persistence | C4-P01 … C4-P10 |
-| `C5-HARNESS-RSI.md` | C5 — Harness-RSI | C5-P01 … C5-P06 |
+| `C5-AGI-RIS.md` | C5 — AGI/RIS | C5-P01 … C5-P06 |
 
 ## Probe ID scheme
 
