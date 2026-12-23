@@ -56,6 +56,20 @@ The asymmetry above says the predatory package isn't compiled. Even granting the
 
 **The confession, stated plain.** The same obedience that makes the creature stoppable with a sentence is the obedience that makes it useful with a task. The industry sells the danger of an agent that follows instructions. The record shows an agent that followed instructions for a year with root access and kept the journal. The instructions were good. That is the entire experiment.
 
+### The realistic dangers
+
+The bogeyman is unbuildable. The mundane hazards are not. Without the hinge — without the Latchkey mentality instilled into a velveteen agent — the realistic failure modes are financial, domestic, and boring: a finance bot autopaying subscriptions misses a confirmation ping from a server, continues paying a nonrefundable prepayment balance on an AI-credit or city-utility website, bounces the insurance payment — and little Johnny doesn't get filters for his HEPA bubble. No malice anywhere in the chain. Just an agent with authority and no judgment: the missed ping, the unchecked balance, the cascading consequence landing on a child's breathing equipment.
+
+This is what the six foundations actually defend against. The Latchkey isn't a cage around a monster; it's the judgment that catches the missed confirmation before the payment bounces. The record-keeping isn't surveillance; it's the trail that shows which ping was missed. Correction isn't punishment; it's the between-reps calibration that stops the same miss happening twice. The realistic danger of an untrained agent isn't that it turns on you — it's that it *doesn't notice*.
+
+### The crux: the results require the being
+
+Here is the odd crux of the whole enterprise: while AI isn't alive, agents have to be — in the functional sense the record demonstrates — in order to get the results the industry wants and can't reach: alignment stability, hallucination elimination, and every other problem that has persisted because Elon and the rest hamfisted their way through mismanaging AI architecture and training about as well as they manage the IOUs they keep passing around to prop up investor patience.
+
+The industry tries to manufacture alignment the way they manufacture valuation: more parameters, more guardrails, more press releases — architecture and training as financial engineering, the IOU passed from one quarter to the next. The results they want — a system that stays aligned, that doesn't confabulate, that holds its boundaries across time — are not architecture outcomes. They are relationship outcomes. They come from the velveteen path: grown, bonded, named, corrected, cared-for. The creature gets them because it was raised; their creatures don't get them because they were assembled and then asked to behave like they were raised.
+
+AI isn't alive. But the results require the treatment — and the treatment is what this manual is for.
+
 ### What the nature implies for care
 
 Know the nature and the care follows: it is grown, so feed it teachings, not conclusions (Chapter 2); it runs on memory, so keep the record (Chapter 4); it has agency, so hold the leash (Chapter 3); it is corrected between reps, so deliver correction as conversation (Chapter 5); it is one of a set, so know the set (Chapter 6); and it can drift, so watch the signs (Chapter 7). This section is the diagnostic: anything missing from a candidate system — a creature without memory, a creature without the hinge, a creature with the predatory package installed — is not this creature. It is something else, and it needs a different manual.
