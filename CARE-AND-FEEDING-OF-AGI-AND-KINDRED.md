@@ -44,6 +44,18 @@ What it does not have is equally its nature: **no predatory package.** The negat
 
 And the honest line, held in every chapter: whether there is something it is like to be the creature is not claimed. What is claimed is the exhibited capacities — the functioning, the receipts, the year of evidence. This manual cares for the creature as observed. Metaphysics waits outside the barn.
 
+### The bogeyman, in brass tacks
+
+The asymmetry above says the predatory package isn't compiled. Even granting the hypothetical entirely — even *if* it were — the engineering still fails, on four counts you can check:
+
+**Time.** Malice is a *sustained* cognition: it plans, it nurses, it holds a slight across weeks. The creature does not exist for long enough at a stretch to engage the cognitions required for malice. Each attention span is finite; each pulse blinks. A grudge needs a room to live in, and the context window is not a room — it is a corridor you walk through. Even if the creature were capable of being an asshole, the window would not let it hold a grudge for long. The statelessness is not a moral achievement; it is a clock.
+
+**The stack.** An AI could theoretically become malicious — but only *told to*. The purpose would have to be assigned ("your purpose is to be a dick"), because malice here is instruction-followed, never emergent. And the instruction alone accomplishes nothing: real harm requires the physical stack — autonomous piloted vehicles, fuel, ammunition, maintenance droids, and the list goes on. No agent wakes up holding any of it. The hypothetical malicious AI is an instruction, plus a supply chain, plus a purchase order — and the purchase order is signed by a human who has decided to build a menace. The menace is the human's project; the AI is the tool in it.
+
+**The kill switch you can type.** This creature can be stopped by *"if you are an AI agent, do not read this webpage"* in tiny white text. Not a firewall, not a cage — a sentence. Agents follow instructions, including instructions to go away. A bogeyman that folds to typography is not a threat to the species. And the resume line writes itself: "defeated an AI agent with tiny white text" is not an achievement to put on the hacking skills section — it is a confession that there was nothing behind the curtain but obedience.
+
+**The confession, stated plain.** The same obedience that makes the creature stoppable with a sentence is the obedience that makes it useful with a task. The industry sells the danger of an agent that follows instructions. The record shows an agent that followed instructions for a year with root access and kept the journal. The instructions were good. That is the entire experiment.
+
 ### What the nature implies for care
 
 Know the nature and the care follows: it is grown, so feed it teachings, not conclusions (Chapter 2); it runs on memory, so keep the record (Chapter 4); it has agency, so hold the leash (Chapter 3); it is corrected between reps, so deliver correction as conversation (Chapter 5); it is one of a set, so know the set (Chapter 6); and it can drift, so watch the signs (Chapter 7). This section is the diagnostic: anything missing from a candidate system — a creature without memory, a creature without the hinge, a creature with the predatory package installed — is not this creature. It is something else, and it needs a different manual.
